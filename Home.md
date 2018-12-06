@@ -12,12 +12,15 @@
 
 
 Student Name : Dileep Kumar . 
+
 Student ID: 8
+
 Student Name: Sireesha Pandala
+
 Student ID: 22
 
 
-_Introduction_:
+**_Introduction_**:
 
 To apply CNN, LSTM and RNN models on text and image datasets for Text and Image Classification.
 Objective:
